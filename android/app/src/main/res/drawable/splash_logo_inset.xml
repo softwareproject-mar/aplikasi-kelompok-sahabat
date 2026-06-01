@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Jangan pakai @drawable/splash di sini (bentrok nama dengan splash.xml). -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/splash_logo"
+    android:insetLeft="14dp"
+    android:insetRight="14dp"
+    android:insetTop="14dp"
+    android:insetBottom="14dp" />

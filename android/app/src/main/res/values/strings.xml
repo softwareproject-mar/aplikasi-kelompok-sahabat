@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kelompok Sahabat Obor Mas</string>
+    <string name="title_activity_main">Kelompok Sahabat Obor Mas</string>
+    <string name="package_name">com.kopdit.obormas</string>
+    <string name="custom_url_scheme">com.kopdit.obormas</string>
+</resources>

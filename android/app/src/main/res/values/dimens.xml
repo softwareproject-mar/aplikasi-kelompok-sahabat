@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Kotak persegi splash: logo asli persegi (512×512); isi kotak = scale seragam, tidak lonjong. -->
+    <dimen name="splash_logo_size">90dp</dimen>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Render logo sebagai bitmap center agar rasio asli terjaga (tidak ketarik). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/splash_background" />
+        </shape>
+    </item>
+    <!-- Batasi ke splash_logo_size agar tidak melebihi layar/kepotong; fill di kotak persegi = zoom proporsional. -->
+    <item
+        android:width="@dimen/splash_logo_size"
+        android:height="@dimen/splash_logo_size"
+        android:gravity="center">
+        <bitmap
+            android:antialias="true"
+            android:filter="true"
+            android:gravity="fill"
+            android:src="@drawable/splash_logo"
+            android:tileMode="disabled" />
+    </item>
+</layer-list>
